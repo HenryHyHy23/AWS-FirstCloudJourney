@@ -14,10 +14,11 @@ pre: " <b> 5.1.2. </b> "
 | **AWS Certificate Manager (ACM)** | Cấp chứng chỉ HTTPS cho CloudFront và Application Load Balancer. |
 | **Amazon VPC và Application Load Balancer (ALB)** | Cấu hình mạng, kiểm soát kết nối và chuyển yêu cầu đến backend. |
 | **Amazon ECR và ECS Fargate** | Lưu container image và chạy backend Spring Boot. |
-| **AWS IAM và Secrets Manager** | Cấp quyền cho ứng dụng và quản lý các thông tin cấu hình nhạy cảm. |
+| **AWS IAM, Secrets Manager và KMS** | Cấp quyền cho ứng dụng và quản lý các thông tin cấu hình nhạy cảm, được mã hóa bằng KMS. |
 | **Amazon Bedrock và Guardrails** | Xử lý các chức năng AI và kiểm tra nội dung đầu vào theo cấu hình. |
 | **Amazon EventBridge, SQS, Lambda và SES** | Chuyển sự kiện, xử lý thông báo và gửi email. |
-| **Amazon CloudWatch và AWS WAF** | Theo dõi log, metrics, hiệu năng frontend và cấu hình bảo vệ các điểm truy cập. |
+| **Amazon CloudWatch, SNS và AWS WAF** | Theo dõi log, metrics, hiệu năng frontend, gửi email cảnh báo qua SNS và bảo vệ các điểm truy cập. |
+| **Amazon Cognito** | Cung cấp Identity Pool để CloudWatch RUM gửi dữ liệu từ trình duyệt. |
 | **Amazon Athena và AWS Glue Data Catalog** | Truy vấn ALB access logs trên S3; Data Catalog lưu thông tin bảng phục vụ truy vấn. |
 | **Supabase** | Lưu dữ liệu PostgreSQL và cung cấp xác thực người dùng. |
 | **Cloudinary, Vietmap và SePay** | Cung cấp dịch vụ hình ảnh, bản đồ và thanh toán. |
@@ -36,7 +37,7 @@ pre: " <b> 5.1.2. </b> "
 
 1. Người dùng gửi thông tin đăng ký hoặc đăng nhập từ frontend đến backend.
 2. Backend làm việc với Supabase Auth để xử lý xác thực; thông tin nghiệp vụ được lưu trong Supabase PostgreSQL.
-3. Ở các luồng có email xác thực, backend gửi email qua SMTP của Amazon SES theo cấu hình.
+3. Các email gửi trực tiếp như mã OTP, kết quả duyệt đăng ký, đặt lại mật khẩu do backend gửi qua SMTP của Amazon SES.
 
 ### 3. Tìm kiếm và AI
 

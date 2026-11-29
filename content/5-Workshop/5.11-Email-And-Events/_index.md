@@ -19,4 +19,4 @@ Configure Amazon SES email and the event flow from the backend through EventBrid
 
 4. [5.11.4 AWS Lambda](./5.11.4-lambda/)
 
-Flow: ECS → EventBridge → SQS → Lambda → Supabase and SES. The backend also sends OTP emails directly using SES SMTP. Use region `ap-southeast-1`.
+Flow: ECS → EventBridge → SQS → Lambda → Supabase and SES. The backend also sends direct emails (OTP, registration results, password resets, and similar) through SES SMTP. Use region `ap-southeast-1`.

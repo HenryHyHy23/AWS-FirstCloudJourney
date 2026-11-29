@@ -19,4 +19,4 @@ Cấu hình Amazon SES gửi email và luồng sự kiện từ backend qua Even
 
 4. [5.11.4 AWS Lambda](./5.11.4-lambda/)
 
-Luồng: ECS → EventBridge → SQS → Lambda → Supabase và SES. Backend cũng gửi email OTP trực tiếp qua SES SMTP. Chọn region `ap-southeast-1` cho các bước.
+Luồng: ECS → EventBridge → SQS → Lambda → Supabase và SES. Backend cũng gửi trực tiếp các email như OTP, kết quả duyệt đăng ký, đặt lại mật khẩu qua SES SMTP. Chọn region `ap-southeast-1` cho các bước.

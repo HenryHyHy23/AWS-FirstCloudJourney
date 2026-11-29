@@ -8,11 +8,11 @@ chapter: false
 
 ### Thông tin sinh viên:
 
-&emsp; **Họ và tên:** Võ Nhật Minh
+&emsp; **Họ và tên:** Nguyễn Đoàn Nhật Đăng
 
-&emsp; **Số điện thoại:** (86)0906304988
+&emsp; **Số điện thoại:** (84)0972696902
 
-&emsp; **Email:** nhatminhvo2311@gmail.com@gmail.com
+&emsp; **Email:** nhatdang23092006@gmail.com
 
 &emsp; **Trường:** Đại học FPT TP.HCM
 

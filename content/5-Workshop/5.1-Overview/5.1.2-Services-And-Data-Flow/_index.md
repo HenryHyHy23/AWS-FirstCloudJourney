@@ -14,10 +14,11 @@ pre: " <b> 5.1.2. </b> "
 | **AWS Certificate Manager (ACM)** | Provide HTTPS certificates for CloudFront and the Application Load Balancer. |
 | **Amazon VPC and Application Load Balancer (ALB)** | Configure networking, control connections, and forward requests to the backend. |
 | **Amazon ECR and ECS Fargate** | Store the container image and run the Spring Boot backend. |
-| **AWS IAM and Secrets Manager** | Grant application permissions and manage sensitive configuration. |
+| **AWS IAM, Secrets Manager, and KMS** | Grant application permissions and manage sensitive configuration encrypted with KMS. |
 | **Amazon Bedrock and Guardrails** | Support AI features and check input according to the configuration. |
 | **Amazon EventBridge, SQS, Lambda, and SES** | Route events, process notifications, and send email. |
-| **Amazon CloudWatch and AWS WAF** | Monitor logs, metrics, and frontend performance, and configure protection for entry points. |
+| **Amazon CloudWatch, SNS, and AWS WAF** | Monitor logs, metrics, and frontend performance, send alarm emails through SNS, and protect the entry points. |
+| **Amazon Cognito** | Provide an Identity Pool so CloudWatch RUM can send browser data. |
 | **Amazon Athena and AWS Glue Data Catalog** | Query ALB access logs in S3; Data Catalog stores table metadata for the queries. |
 | **Supabase** | Store PostgreSQL data and provide user authentication. |
 | **Cloudinary, Vietmap, and SePay** | Provide image, mapping, and payment services. |
@@ -36,7 +37,7 @@ pre: " <b> 5.1.2. </b> "
 
 1. The user submits registration or sign-in information from the frontend to the backend.
 2. The backend works with Supabase Auth for authentication; business data is stored in Supabase PostgreSQL.
-3. For authentication flows that send email, the backend uses Amazon SES SMTP according to its configuration.
+3. Direct emails, such as OTP codes, registration results, and password resets, are sent by the backend through Amazon SES SMTP.
 
 ### 3. Search and AI
 

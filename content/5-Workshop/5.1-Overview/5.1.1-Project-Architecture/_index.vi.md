@@ -25,14 +25,14 @@ Hệ thống sử dụng **Amazon VPC**, subnet, route và security group để 
 
 ### 3. Dữ liệu và các dịch vụ bên ngoài
 
-**Supabase PostgreSQL** lưu dữ liệu nghiệp vụ; **Supabase Auth** cung cấp xác thực tài khoản. Backend kết nối **Cloudinary** để quản lý hình ảnh, **Vietmap** cho bản đồ và địa chỉ, và **SePay** cho thanh toán. AWS Secrets Manager lưu thông tin cấu hình nhạy cảm cho các kết nối này.
+**Supabase PostgreSQL** lưu dữ liệu nghiệp vụ; **Supabase Auth** cung cấp xác thực tài khoản. Backend kết nối **Cloudinary** để quản lý hình ảnh, **Vietmap** cho bản đồ và địa chỉ, và **SePay** cho thanh toán. AWS Secrets Manager lưu thông tin cấu hình nhạy cảm cho các kết nối này, được mã hóa bằng AWS KMS.
 
 ### 4. AI và thông báo
 
-Backend kết nối **Amazon Bedrock** và Guardrails để xử lý các chức năng AI. Trong luồng thông báo theo sự kiện, EventBridge chuyển sự kiện đến SQS; Lambda xử lý các thông báo và Amazon SES gửi email. Những email xác thực được backend gửi theo luồng SMTP đã cấu hình.
+Backend kết nối **Amazon Bedrock** và Guardrails để xử lý các chức năng AI. Trong luồng thông báo theo sự kiện, EventBridge chuyển sự kiện đến SQS; Lambda xử lý các thông báo và Amazon SES gửi email. Backend cũng gửi trực tiếp các email như mã OTP, kết quả duyệt đăng ký, đặt lại mật khẩu qua SMTP của Amazon SES.
 
 ### 5. Giám sát và triển khai
 
-**Amazon CloudWatch** thu thập log, metrics và cảnh báo; CloudWatch RUM ghi nhận hiệu năng và lỗi phía trình duyệt. ALB access logs được lưu trên S3 và truy vấn bằng **Amazon Athena**. **AWS WAF** được cấu hình cho các điểm truy cập của hệ thống.
+**Amazon CloudWatch** thu thập log, metrics và cảnh báo; CloudWatch RUM ghi nhận hiệu năng và lỗi phía trình duyệt. Alarm gửi thông báo cho team qua **Amazon SNS**. ALB access logs được lưu trên S3 và truy vấn bằng **Amazon Athena**. **AWS WAF** được cấu hình cho các điểm truy cập của hệ thống.
 
 Mã nguồn được triển khai qua GitHub Actions: backend được build và đưa lên ECR trước khi cập nhật ECS; frontend được build, tải lên S3 và cập nhật cache CloudFront.

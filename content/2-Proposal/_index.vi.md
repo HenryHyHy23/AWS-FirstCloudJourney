@@ -65,8 +65,9 @@ Người mua B2B có nhiều tác vụ khác nhau: tìm nguyên liệu, so sánh
 - **Elastic Load Balancing (ALB):** Chuyển request API tới backend.
 - **Amazon ECS (Fargate) + Application Auto Scaling:** Chạy backend Spring Boot, tự co giãn 1–3 task.
 - **Amazon ECR:** Lưu Docker image của backend.
-- **Amazon VPC:** Mạng 2 AZ, S3 Gateway Endpoint, VPC Flow Logs.
+- **Amazon VPC:** Mạng 2 AZ và S3 Gateway Endpoint.
 - **AWS Secrets Manager:** Lưu mật khẩu database và khóa tích hợp.
+- **AWS KMS:** Mã hóa các secret lưu trong Secrets Manager.
 - **AWS IAM:** Phân quyền tối thiểu cho task, Lambda và GitHub Actions (OIDC).
 - **Amazon Bedrock:** Model Nova Pro và Guardrails cho Generative UI.
 - **Amazon EventBridge, Amazon SQS, AWS Lambda:** Xử lý sự kiện nghiệp vụ và thông báo bất đồng bộ.
@@ -91,7 +92,7 @@ Ngoài AWS: Supabase (PostgreSQL + Auth), SePay (thanh toán), Cloudinary (ảnh
 
 #### AI Pipeline
 
-1. **Xác thực và hạn mức:** Chỉ Customer đã đăng nhập được dùng AI, tối đa 20 lượt mỗi giờ.
+1. **Xác thực và hạn mức:** Chỉ Customer đã đăng nhập được dùng AI, tối đa 50 lượt mỗi giờ.
 2. **Guardrails:** Bedrock Guardrails kiểm tra câu khách nhập; nội dung bị chặn thì trả lời từ chối, không gọi model.
 3. **Nhận diện ý định:** Nova Pro xác định khách muốn gì (tìm sản phẩm, so sánh, mua lại…) và trích thông tin cần thiết.
 4. **Lấy dữ liệu thật:** Backend gọi tool tìm sản phẩm, dữ liệu trang hoặc mua lại, kèm hồ sơ thói quen của khách. Giá và tồn kho do backend gắn vào giao diện; model chỉ thấy tên và số lượng kết quả.
@@ -166,8 +167,8 @@ Giá region Singapore, tháng 11/2026, chưa gồm thuế và dịch vụ ngoài
 #### Chiến lược giảm thiểu
 
 - **Bảo mật:** Mọi lưu lượng đi qua CloudFront và WAF; ALB chỉ nhận request từ CloudFront; secrets nằm trong Secrets Manager; xác thực webhook SePay; AI chỉ nhận dữ liệu trong phạm vi quyền và có Guardrails.
-- **Chi phí:** Giới hạn tối đa 3 task, 20 lượt AI mỗi giờ cho mỗi khách, AWS Budgets và alarm qua SNS.
-- **Gián đoạn AI:** Gửi heartbeat trong luồng stream, kiểm tra và thử lại kết quả A2UI, fallback về giao diện cơ bản.
+- **Chi phí:** Giới hạn tối đa 3 task, 50 lượt AI mỗi giờ cho mỗi khách, AWS Budgets và alarm qua SNS.
+- **Gián đoạn AI:** Giới hạn thời gian stream 150 giây, kiểm tra và thử lại kết quả A2UI, fallback về giao diện cơ bản.
 - **Dịch vụ ngoài:** Timeout, retry, đối soát thanh toán định kỳ và thông báo lỗi rõ ràng cho người dùng.
 
 ### 8. Kết quả Dự kiến

@@ -65,8 +65,9 @@ B2B buyers have different tasks: finding ingredients, comparing quantity-based p
 - **Elastic Load Balancing (ALB):** Routes API requests to the backend.
 - **Amazon ECS (Fargate) + Application Auto Scaling:** Runs the Spring Boot backend and scales between 1 and 3 tasks.
 - **Amazon ECR:** Stores the backend Docker image.
-- **Amazon VPC:** Network across 2 AZs, S3 Gateway Endpoint, VPC Flow Logs.
+- **Amazon VPC:** Network across 2 AZs and an S3 Gateway Endpoint.
 - **AWS Secrets Manager:** Stores the database password and integration keys.
+- **AWS KMS:** Encrypts the secrets stored in Secrets Manager.
 - **AWS IAM:** Least-privilege access for tasks, Lambda, and GitHub Actions (OIDC).
 - **Amazon Bedrock:** Nova Pro model and Guardrails for Generative UI.
 - **Amazon EventBridge, Amazon SQS, AWS Lambda:** Process business events and asynchronous notifications.
@@ -91,7 +92,7 @@ Outside AWS: Supabase (PostgreSQL + Auth), SePay (payments), Cloudinary (images)
 
 #### AI Pipeline
 
-1. **Authentication and quota:** Only signed-in Customers can use AI, up to 20 requests per hour.
+1. **Authentication and quota:** Only signed-in Customers can use AI, up to 50 requests per hour.
 2. **Guardrails:** Bedrock Guardrails checks the customer's message; blocked content gets a refusal and the model is not called.
 3. **Intent detection:** Nova Pro identifies what the customer wants (search, compare, reorder…) and extracts the needed details.
 4. **Real data:** The backend calls the product search, page data, or reorder tool, together with the customer's habit profile. Prices and stock are bound into the UI by the backend; the model only sees names and result counts.
@@ -166,8 +167,8 @@ Singapore Region prices, November 2026, excluding taxes and services outside AWS
 #### Mitigation Strategies
 
 - **Security:** All traffic goes through CloudFront and WAF; the ALB only accepts requests from CloudFront; secrets live in Secrets Manager; the SePay webhook is verified; the AI only receives permission-scoped data and is checked by Guardrails.
-- **Cost:** A maximum of 3 tasks, 20 AI requests per hour per customer, AWS Budgets, and alarms through SNS.
-- **AI disruption:** Heartbeats in the stream, A2UI validation with one retry, and fallback to the base UI.
+- **Cost:** A maximum of 3 tasks, 50 AI requests per hour per customer, AWS Budgets, and alarms through SNS.
+- **AI disruption:** A 150-second stream timeout, A2UI validation with one retry, and fallback to the base UI.
 - **External services:** Timeouts, retries, scheduled payment reconciliation, and clear error messages for users.
 
 ### 8. Expected Outcomes
