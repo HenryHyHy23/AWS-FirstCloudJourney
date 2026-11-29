@@ -64,12 +64,15 @@ Learn about AI agents, resource sharing, and security checks on AWS.
 
 ### Takeaways
 
-- Manage context and memory to retain useful information and control token usage.
-- Limit agent permissions, check outputs, and retest after fixes.
+- **Voice AI needs more than a good model:** the STT → LLM → TTS pipeline must handle Vietnamese, interruptions, and latency well, and check content before it is spoken.
+- **Share infrastructure with control:** AWS RAM lets multiple accounts reuse subnets and Transit Gateways without recreating them, but access still has to be governed through RAM permissions, IAM, and SCPs.
+- **Security belongs in the development process:** review code and PRs and run pentests early in SIT/UAT; after a fix, retest instead of assuming it is done.
+- **Manage context and memory:** separate short-term and long-term memory, condense context, and clean up old memories so the agent keeps the right information without wasting tokens.
+- **Limit agent permissions:** grant only the permissions needed, check outputs, and never let an agent delete infrastructure or expose secrets and credentials on its own.
 
 ### My Impressions
 
-The Vietnamese AI interview demo stood out to me. My favourite part was the Kiro Crew Q&A because it got straight to tokens, memory, and agent permissions.
+I found this MEET UP very interesting because the content ranged from AI to networking and security, which showed me many different areas of AWS. The Vietnamese AI interview demo impressed me the most, since I did not expect AI to hold such a natural conversation and score a candidate like that. My favourite part was the Kiro Crew Q&A, because the speakers went straight to practical issues such as tokens, memory, and agent permissions — exactly the questions I ran into while building AI features for our team project. After this session I understand better that building an agent is not just about making it work, but also about keeping cost and safety under control. I am grateful to the speakers for taking the time to share such useful knowledge.
 
 ---
 

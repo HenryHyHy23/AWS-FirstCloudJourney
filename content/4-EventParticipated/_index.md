@@ -50,7 +50,7 @@ This section records events I attended during my internship, the topics discusse
 
 &emsp;**Location:** Floor 36, Bitexco Financial Tower, Ho Chi Minh City
 
-&emsp;**Activities:** Programming, sound training, and making smart plush toys as gifts for children.
+&emsp;**Activities:** Programming, sound training, and making smart plush toys as gifts to support orphaned children.
 
 &emsp;**Role:** Participant
 

@@ -72,6 +72,10 @@ The discussions covered software development problems, enterprise applications, 
 - Limit tool permissions and validate parameters. Operations that change important data or systems should have suitable approval and recovery paths; the model's decision is not a substitute for authorization. AWS documents [user confirmation for agent actions](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-userconfirmation.html) as one such mechanism.
 - Evaluate task completion, failure cases, latency, and cost, and inspect execution traces when behavior differs from expectations. These checks connect an impressive demonstration to an application that can be operated and improved. See [AgentCore Observability](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability.html).
 
+### My Impressions
+
+This was the first event I attended during my internship, so I felt a bit nervous but also very happy and excited. The demo of business and development teams working across time zones impressed me the most, because it was the first time I saw an AI Agent not only answer questions but also pick up tickets, take notes, and report back to developers like a real teammate. The career talkshow on Cloud & AI and the Q&A also gave me clearer direction for my studies and showed me which skills I need to build. I am grateful to CMC Global and VietAWS for taking the time to share; this was a good first step that made AI Agents and AWS feel much less unfamiliar to me.
+
 ### References
 
 - [Event program and poster](https://luma.com/8fe9vvps)

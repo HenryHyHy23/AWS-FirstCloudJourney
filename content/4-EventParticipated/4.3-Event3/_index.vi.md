@@ -64,12 +64,15 @@ Tìm hiểu AI agent, chia sẻ tài nguyên và kiểm tra bảo mật trên AW
 
 ### Bài học rút ra
 
-- Quản lý context và memory để agent giữ đúng thông tin, tránh tốn token.
-- Giới hạn quyền của agent, kiểm tra đầu ra và kiểm thử lại sau khi sửa lỗi.
+- **Voice AI cần nhiều hơn một model tốt:** luồng STT → LLM → TTS phải xử lý tốt tiếng Việt, ngắt lời và độ trễ, đồng thời kiểm tra nội dung trước khi phát ra giọng nói.
+- **Dùng chung hạ tầng có kiểm soát:** AWS RAM giúp nhiều account dùng chung subnet, Transit Gateway mà không phải tạo lại, nhưng quyền vẫn phải được quản lý chặt bằng RAM permissions, IAM và SCP.
+- **Bảo mật nên đi cùng quá trình phát triển:** review code, PR và pentest sớm ở môi trường SIT/UAT; sửa lỗi xong phải kiểm thử lại chứ không xem như đã xong.
+- **Quản lý context và memory:** tách bộ nhớ ngắn hạn và dài hạn, rút gọn context và dọn memory cũ để agent giữ đúng thông tin, tránh tốn token.
+- **Giới hạn quyền của agent:** chỉ cấp đúng quyền cần thiết, kiểm tra đầu ra và không để agent tự ý xóa hạ tầng hay làm lộ secret, credential.
 
 ### Cảm nhận
 
-Mình ấn tượng với demo AI phỏng vấn bằng tiếng Việt. Phần mình thích nhất là Q&A của Kiro Crew vì nói thẳng vào chuyện token, memory và quyền của agent.
+Em cảm thấy buổi MEET UP lần này rất thú vị vì nội dung đi từ AI, mạng cho tới bảo mật, giúp em thấy được nhiều mảng khác nhau trên AWS. Em ấn tượng nhất với demo AI phỏng vấn bằng tiếng Việt, vì không nghĩ AI có thể nói chuyện tự nhiên và chấm điểm ứng viên như vậy. Phần em thích nhất là Q&A của Kiro Crew vì anh chị nói thẳng vào những vấn đề thực tế như token, memory và quyền của agent, đúng những thắc mắc em gặp khi làm tính năng AI cho dự án của nhóm. Sau buổi này em hiểu rõ hơn rằng làm agent không chỉ là cho nó chạy được mà còn phải kiểm soát chi phí và an toàn. Em cảm ơn các anh chị diễn giả đã dành thời gian chia sẻ những kiến thức bổ ích này.
 
 ---
 

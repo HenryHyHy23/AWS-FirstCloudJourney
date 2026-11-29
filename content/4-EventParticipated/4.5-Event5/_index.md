@@ -68,7 +68,7 @@ Learn what it takes to move an AI prototype into production, and how Amazon Bedr
 
 ### My Impressions
 
-The restaurant analogy in the first talk made the gap between a prototype and a real system easy to follow. The Cox Automotive and Mobileye case studies were my favourite part, since they showed real numbers instead of just theory. The talk on Identity and Memory also connected well with the AI features in our own project.
+I felt happy and grateful that the speakers took the time and effort to share such useful knowledge, which will be important later on. When I get the chance to work at large corporations and enterprises and get hands-on with big projects, I will not feel as lost, because I have already learned and heard about these topics. I was impressed by the huge amount of new knowledge, which was also genuinely interesting and answered many of my questions as someone just taking my first steps with Cloud and AWS.
 
 ---
 

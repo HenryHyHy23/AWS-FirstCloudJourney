@@ -116,6 +116,10 @@ Speakers from the keynote and the 39 program sessions, grouped by organization.
 - **Treat production readiness as a complete system:** Data governance, identity, resilience, observability, and cost controls need to work together.
 - **Measure business outcomes:** Evaluate completed tasks, reliable recovery, delivery quality, and cost per useful result, alongside coding speed.
 
+### My Impressions
+
+This was the first time I attended a full-day event on the scale of AWS Cloud Day, so I felt quite overwhelmed but also very excited. The keynote by Dr. Werner Vogels impressed me the most, especially the story about the database incident at Amazon, which helped me understand that technology choices should come from how a system is actually used, not from using one tool for every problem. Enterprise sessions such as those from VPBank and TCBS also showed me how enterprises really bring AI into operations, with many requirements around security, reliability, and cost that I had never thought about before. I am grateful to the speakers for taking the time to share; this event gave me a broader view of Cloud and AI and more motivation to keep learning.
+
 ---
 
 ![Checked in at the event](/images/4-EventParticipated/4.2-Event2/check-in.png)

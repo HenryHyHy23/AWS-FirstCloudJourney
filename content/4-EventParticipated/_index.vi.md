@@ -50,7 +50,7 @@ Phần này ghi lại các sự kiện em tham dự trong kỳ thực tập, n�
 
 &emsp;**Địa điểm:** Tầng 36, Bitexco Financial Tower, TP. Hồ Chí Minh
 
-&emsp;**Nội dung:** Lập trình, huấn luyện âm thanh và làm gấu bông thông minh tặng trẻ em.
+&emsp;**Nội dung:** Lập trình, huấn luyện âm thanh và làm gấu bông thông minh tặng các bạn nhỏ mồ côi.
 
 &emsp;**Vai trò:** Người tham gia
 

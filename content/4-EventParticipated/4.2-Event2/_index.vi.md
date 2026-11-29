@@ -116,6 +116,10 @@ Diễn giả của phần keynote và 39 phiên trong chương trình, được 
 - **Xem production readiness là bài toán toàn hệ thống:** Governance dữ liệu, danh tính, chịu lỗi, observability và kiểm soát chi phí cần phối hợp với nhau.
 - **Đo kết quả nghiệp vụ:** Đánh giá nhiệm vụ hoàn thành, khôi phục tin cậy, chất lượng bàn giao và chi phí trên kết quả hữu ích, bên cạnh tốc độ viết mã.
 
+### Cảm nhận
+
+Đây là lần đầu em tham dự một sự kiện cả ngày với quy mô lớn như AWS Cloud Day nên em cảm thấy rất choáng ngợp nhưng cũng vô cùng hào hứng. Em ấn tượng nhất với phần keynote của Dr. Werner Vogels, đặc biệt là câu chuyện về sự cố cơ sở dữ liệu tại Amazon, giúp em hiểu rằng chọn công nghệ phải xuất phát từ cách sử dụng thực tế chứ không phải dùng một thứ cho mọi bài toán. Các phiên chia sẻ từ doanh nghiệp như VPBank hay TCBS cũng cho em thấy doanh nghiệp thật sự đưa AI vào vận hành như thế nào, với rất nhiều yêu cầu về bảo mật, độ tin cậy và chi phí mà trước giờ em chưa nghĩ tới. Em cảm ơn các anh chị diễn giả đã dành thời gian chia sẻ, buổi này giúp em có cái nhìn rộng hơn về Cloud và AI, đồng thời có thêm động lực để học hỏi nhiều hơn.
+
 ---
 
 ![Đã Check in tại sự kiện](/images/4-EventParticipated/4.2-Event2/check-in.png)

@@ -68,7 +68,7 @@ Hiểu những gì cần có để đưa một prototype AI lên production, và
 
 ### Cảm nhận
 
-Cách ví von nhà hàng ở phần đầu giúp mình hình dung rõ khoảng cách giữa prototype và hệ thống thật. Mình thích nhất phần case study của Cox Automotive và Mobileye vì có số liệu thực tế chứ không chỉ lý thuyết. Phần Identity và Memory cũng khá sát với các tính năng AI trong dự án của nhóm.
+Em cảm thấy vui và ý nghĩa vì anh chị đã dành thời gian và công sức để chia sẻ những kiến thức bổ ích, quan trọng cho sau này. Khi có cơ hội làm việc ở các tập đoàn, doanh nghiệp và sờ tay vào các dự án lớn, em sẽ không còn bỡ ngỡ nhiều vì đã được học và nghe qua từ trước. Em ấn tượng trước lượng kiến thức khổng lồ và mới lạ nhưng cũng không kém phần thú vị, giải đáp nhiều thắc mắc của em khi mới lần đầu bập bẹ tiếp xúc với Cloud và AWS.
 
 ---
 
