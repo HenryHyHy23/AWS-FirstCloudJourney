@@ -51,7 +51,7 @@ B2B buyers have different tasks: finding ingredients, comparing quantity-based p
 
 ### 3. Solution Architecture
 
-![AWS architecture diagram for Bite to Business](/images/2-Proposal/B2B-AWS-Architecture.png)
+![AWS architecture diagram for Bite to Business](/images/2-Proposal/B2B-AWS-Architecture.webp)
 
 **Request flow:** User → CloudFront (+ WAF) → S3 (web) or `/api/*` → ALB (+ WAF) → ECS Fargate. Only the SePay webhook goes directly to the ALB.
 

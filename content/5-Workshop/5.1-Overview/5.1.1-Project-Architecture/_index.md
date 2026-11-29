@@ -9,7 +9,7 @@ pre: " <b> 5.1.1. </b> "
 
 The diagram below shows the main components of Bite to Business and the connections between the application, AWS, and external services.
 
-![Bite to Business AWS architecture](/images/2-Proposal/B2B-AWS-Architecture.png)
+![Bite to Business AWS architecture](/images/2-Proposal/B2B-AWS-Architecture.webp)
 
 ## Architecture layers
 

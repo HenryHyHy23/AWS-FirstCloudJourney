@@ -13,7 +13,7 @@ This workshop builds a practice environment based on the project's AWS architect
 
 ## Architecture overview
 
-![Bite to Business architecture](/images/2-Proposal/B2B-AWS-Architecture.png)
+![Bite to Business architecture](/images/2-Proposal/B2B-AWS-Architecture.webp)
 
 The main components and flows are:
 

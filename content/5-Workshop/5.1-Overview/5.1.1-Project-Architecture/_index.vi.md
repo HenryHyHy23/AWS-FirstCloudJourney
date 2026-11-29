@@ -9,7 +9,7 @@ pre: " <b> 5.1.1. </b> "
 
 Sơ đồ dưới đây mô tả các thành phần chính của hệ thống Bite to Business và kết nối giữa ứng dụng, AWS và các dịch vụ bên ngoài.
 
-![Kiến trúc AWS của Bite to Business](/images/2-Proposal/B2B-AWS-Architecture.png)
+![Kiến trúc AWS của Bite to Business](/images/2-Proposal/B2B-AWS-Architecture.webp)
 
 ## Các lớp trong kiến trúc
 

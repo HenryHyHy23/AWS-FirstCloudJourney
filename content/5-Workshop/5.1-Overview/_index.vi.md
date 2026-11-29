@@ -13,7 +13,7 @@ Workshop này dựng một môi trường thực hành dựa trên kiến trúc 
 
 ## Kiến trúc tổng quan
 
-![Sơ đồ kiến trúc Bite to Business](/images/2-Proposal/B2B-AWS-Architecture.png)
+![Sơ đồ kiến trúc Bite to Business](/images/2-Proposal/B2B-AWS-Architecture.webp)
 
 Các thành phần và luồng chính:
 
