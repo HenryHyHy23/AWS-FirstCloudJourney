@@ -1,38 +1,41 @@
 ---
-title: "Prepare the lab environment"
-menuTitle: "Prerequisites"
+title: "Prerequisites"
 weight: 2
 chapter: false
-pre: "<b> 5.2. </b> "
+pre: " <b> 5.2. </b> "
 ---
 
+## Objective
 
+Prepare the account, tools, and information needed to deploy the Bite to Business practice environment on AWS.
 
-Use an AWS lab account, clone the team's React and Spring Boot repositories and select the revision for the exercise. Prepare deployment permissions, a test mailbox and DNS access if exercising custom domains. Install Docker, Git, Node/npm, AWS CLI, PowerShell and the JDK required by the backend build.
+## 1. AWS account
 
+- Create a new AWS account for the workshop and complete AWS account verification and payment setup.
+- Enable multi-factor authentication (MFA) for the root account. Set up a separate administrative identity for day-to-day access and workshop activities.
+- Sign in to the AWS Management Console and select **Asia Pacific (Singapore) — `ap-southeast-1`**. This is the main workshop region. The ACM certificate for CloudFront will be created in **US East (N. Virginia) — `us-east-1`** in the CloudFront section.
 
-```powershell
-git --version
-docker version
-aws --version
-aws sts get-caller-identity --query Arn --output text
-node --version
-npm --version
-```
+## 2. Budget
 
+A standard budget sends alerts and may update with a delay; it does not stop resources by default when the threshold is exceeded. ALB, ECS, CloudFront, and other services can incur charges.
 
-## Values to determine before creating resources
+## 3. Source code and tools
 
-**Region.** The backend, Bedrock quota and EventBridge captures use Singapore. The CloudFront certificate is in N. Virginia. For frontend S3 use the Region selected at bucket creation.
+Prepare access to the **Generate-UI-FE** and **Generate-UI-BE** repositories, Git, Node.js/npm, Java 21, Docker, and AWS CLI. AWS Console is used for service configuration; building the image and uploading the frontend require command-line tools. Specific versions and commands will be covered in the relevant sections.
 
-**Names and IDs.** The captures show generate-ui-be (ECR), btb-backend (secret), btb-backend-tg (target group), btb-events (bus), btb-customer-events (queue) and btb-system-alerts (SNS). In a shared environment use a lab suffix and update ARNs in all examples.
+## 4. External services and information
 
-## Execution order for a fresh account
+- **Supabase:** a practice project for PostgreSQL and Auth with separate connection information.
+- **Cloudinary and Vietmap:** accounts and API keys for the practice environment.
+- **SePay:** an account and payment configuration for the environment being validated. The introduction currently specifies **Live**, so transactions can involve real money.
+- **Domain:** a domain or subdomain you control for DNS, HTTPS, and email.
+- **GitHub:** repository access for CI/CD configuration.
 
-1. Budget → IAM → VPC and private-task egress. Complete IAM scoping after the secret, bus and queue ARNs exist.
+These services and connection details will be configured in detail in section 5.3.
 
-2. ECR/image and S3/build → hosted zone/delegation → two ACM certificates → secret and log group → target group, ALB → ECS service.
+## Preparation sections
 
-3. Create the api alias to ALB → CloudFront/OAC and both behaviors → frontend alias → WAF. Check frontend, deep link and API health.
-
-4. SNS → alarm; RUM → Cognito → rebuild FE; SQS → EventBridge → test message. Finish demo, cost estimate and cleanup in 5.11–5.13.
+1. [5.2.1 AWS account and region](./5.2.1-aws-account-and-region/)
+2. [5.2.2 IAM access and MFA](./5.2.2-iam-access-and-mfa/)
+3. [5.2.3 Budget and costs](./5.2.3-budget-and-costs/)
+4. [5.2.4 Source code and tools](./5.2.4-source-code-and-tools/)

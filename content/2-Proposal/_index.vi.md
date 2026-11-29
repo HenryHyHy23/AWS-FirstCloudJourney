@@ -51,7 +51,7 @@ Người mua B2B có nhiều tác vụ khác nhau: tìm nguyên liệu, so sánh
 
 ### 3. Kiến trúc Giải pháp
 
-![Sơ đồ kiến trúc AWS của Bite to Business](/images/2-Proposal/BTB-AWS-Architecture-Page-1.drawio.png)
+![Sơ đồ kiến trúc AWS của Bite to Business](/images/2-Proposal/B2B-AWS-Architecture.png)
 
 **Luồng request:** Người dùng → CloudFront (+ WAF) → S3 (web) hoặc `/api/*` → ALB (+ WAF) → ECS Fargate. Chỉ webhook SePay đi thẳng vào ALB.
 

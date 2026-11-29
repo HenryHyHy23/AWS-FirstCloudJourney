@@ -1,38 +1,41 @@
 ---
-title: "Chuẩn bị môi trường lab"
-menuTitle: "Chuẩn bị"
+title: "Chuẩn bị"
 weight: 2
 chapter: false
-pre: "<b> 5.2. </b> "
+pre: " <b> 5.2. </b> "
 ---
 
+## Mục tiêu
 
+Chuẩn bị tài khoản, công cụ và thông tin cần thiết để triển khai môi trường thực hành Bite to Business trên AWS.
 
-Dùng tài khoản AWS lab, clone repo React và Spring Boot của nhóm và chọn revision cần thực hành. Chuẩn bị quyền triển khai các dịch vụ của bài, một hộp thư test và quyền quản lý DNS nếu thử custom domain. Cài Docker, Git, Node/npm, AWS CLI, PowerShell và JDK theo file build backend.
+## 1. Tài khoản AWS
 
+- Tạo một tài khoản AWS mới cho workshop và hoàn tất các bước xác minh tài khoản, thanh toán theo hướng dẫn của AWS.
+- Bật xác thực đa yếu tố (MFA) cho tài khoản root. Thiết lập một danh tính quản trị riêng để đăng nhập và thực hành hằng ngày.
+- Đăng nhập AWS Management Console và chọn **Asia Pacific (Singapore) — `ap-southeast-1`**. Đây là region chính của workshop. Chứng chỉ ACM cho CloudFront sẽ được tạo ở **US East (N. Virginia) — `us-east-1`** trong phần CloudFront.
 
-```powershell
-git --version
-docker version
-aws --version
-aws sts get-caller-identity --query Arn --output text
-node --version
-npm --version
-```
+## 2. Ngân sách
 
+Budget thông thường gửi cảnh báo và có thể cập nhật trễ; không mặc định dừng tài nguyên khi vượt mức. ALB, ECS, CloudFront và các dịch vụ khác có thể phát sinh chi phí.
 
-## Giá trị cần xác định trước khi tạo tài nguyên
+## 3. Mã nguồn và công cụ
 
-**Region.** Bộ ảnh backend, Bedrock quota và EventBridge dùng Singapore; chứng chỉ cho CloudFront dùng N. Virginia. S3 cho frontend dùng Region đã chọn trên màn Create bucket.
+Chuẩn bị quyền truy cập mã nguồn **Generate-UI-FE** và **Generate-UI-BE**, Git, Node.js/npm, Java 21, Docker và AWS CLI. Workshop sử dụng AWS Console cho cấu hình dịch vụ; một số bước build image và tải frontend cần công cụ dòng lệnh. Các phiên bản và lệnh cụ thể sẽ được hướng dẫn trong từng phần.
 
-**Tên và ID.** Trong ảnh có generate-ui-be (ECR), btb-backend (secret), btb-backend-tg (target group), btb-events (bus), btb-customer-events (queue), btb-system-alerts (SNS). Với môi trường dùng chung, thêm hậu tố lab và cập nhật ARN trong mọi ví dụ.
+## 4. Dịch vụ và thông tin cần chuẩn bị
 
-## Trình tự thực hành khi bắt đầu từ tài khoản trống
+- **Supabase:** một project thực hành cho PostgreSQL và Auth, cùng thông tin kết nối riêng.
+- **Cloudinary và Vietmap:** tài khoản và khóa API dùng cho môi trường thực hành.
+- **SePay:** tài khoản và cấu hình thanh toán theo môi trường sẽ kiểm tra. Phần giới thiệu hiện chọn **Live**, nên giao dịch có thể sử dụng tiền thật.
+- **Domain:** domain hoặc subdomain do bạn quản lý để cấu hình DNS, HTTPS và email.
+- **GitHub:** quyền truy cập repository để cấu hình CI/CD.
 
-1. Budget → IAM → VPC và đường ra cho private task. Chuẩn bị IAM bổ sung sau khi có ARN secret, bus và queue.
+Các dịch vụ và thông tin kết nối sẽ được thiết lập chi tiết ở phần 5.3.
 
-2. ECR/image và S3/build → hosted zone/ủy quyền DNS → ACM hai Region → secret và log group → target group, ALB → ECS service.
+## Các phần chuẩn bị
 
-3. Tạo alias api tới ALB → CloudFront/OAC và hai behavior → Alias FE → WAF. Kiểm tra FE, route con, API health.
-
-4. SNS → alarm; RUM → Cognito → build lại FE; SQS → EventBridge → thử message. Hoàn thành demo, dự toán và cleanup ở 5.11–5.13.
+1. [5.2.1 Tài khoản AWS và region](./5.2.1-aws-account-and-region/)
+2. [5.2.2 Quyền truy cập IAM và MFA](./5.2.2-iam-access-and-mfa/)
+3. [5.2.3 Ngân sách và chi phí](./5.2.3-budget-and-costs/)
+4. [5.2.4 Mã nguồn và công cụ](./5.2.4-source-code-and-tools/)

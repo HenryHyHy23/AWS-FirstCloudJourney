@@ -1,33 +1,48 @@
 ---
-title: "Bite to Business trên AWS"
-menuTitle: "Workshop"
+title: "Workshop"
 weight: 5
-chapter: false
-pre: "<b> 5. </b> "
+chapter: true
+pre: " <b> 5. </b> "
 ---
 
+# Triển khai Bite to Business trên AWS
 
+Workshop hướng dẫn triển khai môi trường thực hành cho **Bite to Business**, một ứng dụng thương mại điện tử B2B về thực phẩm. Hệ thống gồm frontend React, backend Spring Boot chạy trên AWS và các dịch vụ bên ngoài cho cơ sở dữ liệu, hình ảnh, bản đồ và thanh toán.
 
-Triển khai storefront React và API Spring Boot của Bite to Business, từ VPC đầu tiên tới lúc một yêu cầu mua hàng đi qua CloudFront, ALB và ECS. Sau đó theo dõi lỗi, chi phí và sự kiện đơn hàng.
+Tạo tài nguyên trên AWS, cấu hình từng dịch vụ bằng AWS Management Console và chụp ảnh các bước thực hiện.
 
-## Cách thực hiện workshop
+## Kiến trúc tổng quan
 
-Dùng tài khoản lab cho các bước tạo tài nguyên. Tên trong ảnh giúp đối chiếu thao tác. Thay domain, account ID, ARN, UUID và credential bằng giá trị của môi trường riêng. Bấm vào ảnh để xem chi tiết. Mỗi bước thực hành ghi thao tác và các trường cần điền. Trong một nhóm policy, mẫu đầu tiên có ảnh cùng code ngay bên dưới. Các mục “Xem ảnh đối chiếu” mở thêm màn hình khi cần.
+Người dùng truy cập website qua **Amazon CloudFront**. Frontend được lưu trong bucket **Amazon S3**; các yêu cầu `/api/*` được chuyển đến **Application Load Balancer** và backend chạy trên **Amazon ECS Fargate**. Backend kết nối **Supabase** để quản lý dữ liệu và xác thực.Đồng thời kết nối với các dịch vụ khác để phục vụ các nghiệp vụ của website.
 
-**Phạm vi minh chứng.** Note xác nhận nhóm đã triển khai FE/BE. Ảnh bổ sung custom bus EventBridge, queue SQS, rule WAF ở nhiều thời điểm và cấu hình quota Bedrock. Kết quả API AI production, RUM ingestion và consumer xử lý sự kiện cần kiểm thử tại 5.11.
+Hệ thống sử dụng **Amazon Bedrock** cho các tính năng AI; **Amazon EventBridge, Amazon SQS, AWS Lambda và Amazon SES** cho các luồng sự kiện và email; **Amazon CloudWatch** để theo dõi hoạt động. Cloudinary, Vietmap và SePay cung cấp chức năng hình ảnh, bản đồ và thanh toán.
 
-## Các bài thực hành
+Phần **Giới thiệu kiến trúc (5.1)** sẽ trình bày chi tiết các thành phần và luồng dữ liệu.
 
-- [5.1. Tổng quan](5.1-overview/)
-- [5.2. Chuẩn bị](5.2-prerequisites/)
-- [5.3. Kiến trúc và luồng dữ liệu](5.3-architecture/)
-- [5.4. Mạng và thiết lập nền tảng](5.4-foundation/)
-- [5.5. Container và lưu trữ](5.5-containers-storage/)
-- [5.6. Triển khai Backend và AI](5.6-backend-ai/)
-- [5.7. Phân phối web và bảo mật](5.7-web-security/)
-- [5.8. Giám sát, cảnh báo và sự kiện](5.8-monitoring-alerts/)
-- [5.9. Tích hợp dịch vụ bên ngoài](5.9-external-integrations/)
-- [5.10. Triển khai CI/CD](5.10-ci-cd/)
-- [5.11. Kiểm thử và trình diễn](5.11-testing/)
-- [5.12. Dự toán chi phí](5.12-cost/)
-- [5.13. Dọn tài nguyên và khắc phục lỗi](5.13-cleanup/)
+## Mục tiêu
+
+Sau workshop, bạn có thể:
+
+- Tạo hạ tầng mạng, triển khai frontend và backend trên AWS.
+- Kết nối ứng dụng với các dịch vụ ngoài và quản lý thông tin cấu hình bằng AWS Secrets Manager.
+- Cấu hình AI, hàng đợi, email, bảo mật, giám sát và quy trình triển khai.
+- Kiểm tra các luồng ứng dụng và dọn tài nguyên thực hành sau khi hoàn tất.
+
+## Nội dung workshop
+
+1. **Tổng quan:** Kiến trúc, dịch vụ và luồng dữ liệu.
+2. **Chuẩn bị:** Tài khoản AWS, region, ngân sách, mã nguồn và công cụ.
+3. **Dịch vụ bên ngoài:** Supabase, Cloudinary, Vietmap, SePay và domain.
+4. **Amazon VPC:** Mạng, subnet, route, security group và S3 endpoint.
+5. **IAM và Secrets Manager:** Role, quyền truy cập và cấu hình bảo mật.
+6. **Amazon ECR:** Đóng gói và lưu image backend.
+7. **Application Load Balancer:** Target group, HTTPS và access logs.
+8. **Amazon ECS Fargate:** Task, service, networking và auto scaling.
+9. **Amazon S3:** Bucket frontend và nội dung website.
+10. **CloudFront và DNS:** OAC, HTTPS, định tuyến API và SPA.
+11. **Email và sự kiện:** SES, SQS, EventBridge và Lambda.
+12. **Amazon Bedrock:** Model, Guardrails và tích hợp AI.
+13. **Giám sát và bảo mật:** CloudWatch, RUM, Athena và AWS WAF.
+14. **CI/CD:** GitHub Actions triển khai backend và frontend.
+15. **Kiểm thử và đánh giá:** Kiểm tra luồng ứng dụng, thanh toán thử, logs và metrics.
+16. **Dọn dẹp tài nguyên:** Xóa tài nguyên thực hành sau khi hoàn tất.

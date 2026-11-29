@@ -53,3 +53,14 @@ Phần này ghi lại các sự kiện em tham dự trong kỳ thực tập, n�
 &emsp;**Nội dung:** Lập trình, huấn luyện âm thanh và làm gấu bông thông minh tặng trẻ em.
 
 &emsp;**Vai trò:** Người tham gia
+
+---
+
+### [Sự kiện 5](4.5-Event5/)
+&emsp;**Tên sự kiện:** MEET UP
+
+&emsp;**Thời gian:** 09:00–12:00 (UTC+7), ngày 14/11/2026
+
+&emsp;**Địa điểm:** Tầng 26, Bitexco Financial Tower, TP. Hồ Chí Minh
+
+&emsp;**Vai trò:** Người tham dự

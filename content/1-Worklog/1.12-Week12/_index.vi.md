@@ -15,7 +15,7 @@ pre: " <b> 1.12. </b> "
 
 | Ngày | Công việc             | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --------------------- | ------------ | --------------- | -------------- |
-| 1 | - Ôn thi Coursera. <br> - Hoàn thiện final project. <br> - Hoàn thành toàn bộ workshop và các tài liệu đính kèm để nộp. | 30/11/2026 | 30/11/2026 | |
+| 1 | - Ôn thi Coursera. <br> - Hoàn thiện final project. <br> - Hoàn thành toàn bộ workshop và các tài liệu đính kèm để nộp. <br> - **Final project:** Rà soát lại toàn bộ hạ tầng AWS và ghi lại trong workshop. | 30/11/2026 | 30/11/2026 | |
 
 ### Kết quả đạt được tuần 12:
 

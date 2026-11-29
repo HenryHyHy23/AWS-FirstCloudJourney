@@ -15,7 +15,7 @@ pre: " <b> 1.12. </b> "
 
 | Day | Task                    | Start Date | Completion Date | Resources |
 | --- | ----------------------- | ---------- | --------------- | --------- |
-| 1 | - Prepare for the Coursera exam. <br> - Finish the final project. <br> - Complete the entire workshop and all attached documents for submission. | 30/11/2026 | 30/11/2026 | |
+| 1 | - Prepare for the Coursera exam. <br> - Finish the final project. <br> - Complete the entire workshop and all attached documents for submission. <br> - **Final project:** Review the whole AWS setup end to end and document it in the workshop. | 30/11/2026 | 30/11/2026 | |
 
 ### Week 12 Achievements:
 

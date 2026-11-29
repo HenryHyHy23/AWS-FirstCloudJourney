@@ -1,5 +1,5 @@
 ---
-title: "Các bài blogs đã dịch"
+title: "Các bài blog đã đăng"
 weight: 3
 chapter: false
 pre: " <b> 3. </b> "
