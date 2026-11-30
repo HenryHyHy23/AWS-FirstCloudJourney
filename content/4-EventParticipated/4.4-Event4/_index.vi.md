@@ -35,7 +35,7 @@ Tham gia hoạt động STEM thiện nguyện làm gấu bông thông minh, kế
 
 ### Cảm nhận
 
-Em cảm thấy vui và ý nghĩa khi tham gia hoạt động này, vì ngoài việc được học STEM qua thực hành, em còn được góp một món quà nhỏ cho các bạn nhỏ mồ côi. Lúc thấy con gấu bông phản hồi lại âm thanh sau khi tự tay lập trình và huấn luyện, em thấy rất thú vị và hiểu rõ hơn cách phần mềm kết hợp với phần cứng. Điều em thích nhất là kiến thức được học lại biến thành thứ có ích cho các em. Em cảm ơn ban tổ chức đã tạo ra một hoạt động thật ý nghĩa như vậy.
+Mình cảm thấy vui và ý nghĩa khi tham gia hoạt động này, vì ngoài việc được học STEM qua thực hành, mình còn được góp một món quà nhỏ cho các bạn nhỏ mồ côi. Lúc thấy con gấu bông phản hồi lại âm thanh sau khi tự tay lập trình và huấn luyện, mình thấy rất thú vị và hiểu rõ hơn cách phần mềm kết hợp với phần cứng. Điều mình thích nhất là kiến thức được học lại biến thành thứ có ích cho các em. Mình cảm ơn ban tổ chức đã tạo ra một hoạt động thật ý nghĩa như vậy.
 
 ---
 

@@ -74,7 +74,7 @@ Buổi trao đổi có góc nhìn từ bài toán phát triển phần mềm, �
 
 ### Cảm nhận
 
-Đây là sự kiện đầu tiên em tham gia trong kỳ thực tập nên em cảm thấy khá hồi hộp nhưng cũng rất vui và hào hứng. Em ấn tượng nhất với phần demo business và dev làm việc khác múi giờ, vì lần đầu em thấy AI Agent không chỉ trả lời câu hỏi mà còn tự nhận ticket, ghi chú và báo lại cho dev như một đồng đội thật sự. Phần talkshow về nghề nghiệp Cloud & AI và Q&A cũng giúp em có thêm định hướng học tập, biết mình cần trau dồi những kỹ năng gì. Em cảm ơn anh chị CMC Global và VietAWS đã dành thời gian chia sẻ, đây là bước khởi đầu giúp em bớt bỡ ngỡ khi tiếp xúc với AI Agent và AWS.
+Đây là sự kiện đầu tiên mình tham gia trong kỳ thực tập nên mình cảm thấy khá hồi hộp nhưng cũng rất vui và hào hứng. Mình ấn tượng nhất với phần demo business và dev làm việc khác múi giờ, vì lần đầu mình thấy AI Agent không chỉ trả lời câu hỏi mà còn tự nhận ticket, ghi chú và báo lại cho dev như một đồng đội thật sự. Phần talkshow về nghề nghiệp Cloud & AI và Q&A cũng giúp mình có thêm định hướng học tập, biết mình cần trau dồi những kỹ năng gì. Mình cảm ơn anh chị CMC Global và VietAWS đã dành thời gian chia sẻ, đây là bước khởi đầu giúp mình bớt bỡ ngỡ khi tiếp xúc với AI Agent và AWS.
 
 ### Nguồn tham khảo
 

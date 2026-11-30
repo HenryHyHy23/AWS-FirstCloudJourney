@@ -68,7 +68,7 @@ Hiểu những gì cần có để đưa một prototype AI lên production, và
 
 ### Cảm nhận
 
-Em cảm thấy vui và ý nghĩa vì anh chị đã dành thời gian và công sức để chia sẻ những kiến thức bổ ích, quan trọng cho sau này. Khi có cơ hội làm việc ở các tập đoàn, doanh nghiệp và sờ tay vào các dự án lớn, em sẽ không còn bỡ ngỡ nhiều vì đã được học và nghe qua từ trước. Em ấn tượng trước lượng kiến thức khổng lồ và mới lạ nhưng cũng không kém phần thú vị, giải đáp nhiều thắc mắc của em khi mới lần đầu bập bẹ tiếp xúc với Cloud và AWS.
+Mình cảm thấy vui và ý nghĩa vì anh chị đã dành thời gian và công sức để chia sẻ những kiến thức bổ ích, quan trọng cho sau này. Khi có cơ hội làm việc ở các tập đoàn, doanh nghiệp và sờ tay vào các dự án lớn, mình sẽ không còn bỡ ngỡ nhiều vì đã được học và nghe qua từ trước. Mình ấn tượng trước lượng kiến thức khổng lồ và mới lạ nhưng cũng không kém phần thú vị, giải đáp nhiều thắc mắc của mình khi mới lần đầu bập bẹ tiếp xúc với Cloud và AWS.
 
 ---
 

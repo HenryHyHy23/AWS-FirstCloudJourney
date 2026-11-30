@@ -118,7 +118,7 @@ Diễn giả của phần keynote và 39 phiên trong chương trình, được 
 
 ### Cảm nhận
 
-Đây là lần đầu em tham dự một sự kiện cả ngày với quy mô lớn như AWS Cloud Day nên em cảm thấy rất choáng ngợp nhưng cũng vô cùng hào hứng. Em ấn tượng nhất với phần keynote của Dr. Werner Vogels, đặc biệt là câu chuyện về sự cố cơ sở dữ liệu tại Amazon, giúp em hiểu rằng chọn công nghệ phải xuất phát từ cách sử dụng thực tế chứ không phải dùng một thứ cho mọi bài toán. Các phiên chia sẻ từ doanh nghiệp như VPBank hay TCBS cũng cho em thấy doanh nghiệp thật sự đưa AI vào vận hành như thế nào, với rất nhiều yêu cầu về bảo mật, độ tin cậy và chi phí mà trước giờ em chưa nghĩ tới. Em cảm ơn các anh chị diễn giả đã dành thời gian chia sẻ, buổi này giúp em có cái nhìn rộng hơn về Cloud và AI, đồng thời có thêm động lực để học hỏi nhiều hơn.
+Đây là lần đầu mình tham dự một sự kiện cả ngày với quy mô lớn như AWS Cloud Day nên mình cảm thấy rất choáng ngợp nhưng cũng vô cùng hào hứng. Mình ấn tượng nhất với phần keynote của Dr. Werner Vogels, đặc biệt là câu chuyện về sự cố cơ sở dữ liệu tại Amazon, giúp mình hiểu rằng chọn công nghệ phải xuất phát từ cách sử dụng thực tế chứ không phải dùng một thứ cho mọi bài toán. Các phiên chia sẻ từ doanh nghiệp như VPBank hay TCBS cũng cho mình thấy doanh nghiệp thật sự đưa AI vào vận hành như thế nào, với rất nhiều yêu cầu về bảo mật, độ tin cậy và chi phí mà trước giờ mình chưa nghĩ tới. Mình cảm ơn các anh chị diễn giả đã dành thời gian chia sẻ, buổi này giúp mình có cái nhìn rộng hơn về Cloud và AI, đồng thời có thêm động lực để học hỏi nhiều hơn.
 
 ---
 

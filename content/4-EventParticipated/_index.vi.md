@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-Phần này ghi lại các sự kiện em tham dự trong kỳ thực tập, nội dung trao đổi và những bài học có thể áp dụng vào việc học, xây dựng hệ thống trên AWS.
+Phần này ghi lại các sự kiện mình tham dự trong kỳ thực tập, nội dung trao đổi và những bài học có thể áp dụng vào việc học, xây dựng hệ thống trên AWS.
 
 ---
 

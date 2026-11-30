@@ -72,7 +72,7 @@ Tìm hiểu AI agent, chia sẻ tài nguyên và kiểm tra bảo mật trên AW
 
 ### Cảm nhận
 
-Em cảm thấy buổi MEET UP lần này rất thú vị vì nội dung đi từ AI, mạng cho tới bảo mật, giúp em thấy được nhiều mảng khác nhau trên AWS. Em ấn tượng nhất với demo AI phỏng vấn bằng tiếng Việt, vì không nghĩ AI có thể nói chuyện tự nhiên và chấm điểm ứng viên như vậy. Phần em thích nhất là Q&A của Kiro Crew vì anh chị nói thẳng vào những vấn đề thực tế như token, memory và quyền của agent, đúng những thắc mắc em gặp khi làm tính năng AI cho dự án của nhóm. Sau buổi này em hiểu rõ hơn rằng làm agent không chỉ là cho nó chạy được mà còn phải kiểm soát chi phí và an toàn. Em cảm ơn các anh chị diễn giả đã dành thời gian chia sẻ những kiến thức bổ ích này.
+Mình cảm thấy buổi MEET UP lần này rất thú vị vì nội dung đi từ AI, mạng cho tới bảo mật, giúp mình thấy được nhiều mảng khác nhau trên AWS. Mình ấn tượng nhất với demo AI phỏng vấn bằng tiếng Việt, vì không nghĩ AI có thể nói chuyện tự nhiên và chấm điểm ứng viên như vậy. Phần mình thích nhất là Q&A của Kiro Crew vì anh chị nói thẳng vào những vấn đề thực tế như token, memory và quyền của agent, đúng những thắc mắc mình gặp khi làm tính năng AI cho dự án của nhóm. Sau buổi này mình hiểu rõ hơn rằng làm agent không chỉ là cho nó chạy được mà còn phải kiểm soát chi phí và an toàn. Mình cảm ơn các anh chị diễn giả đã dành thời gian chia sẻ những kiến thức bổ ích này.
 
 ---
 
