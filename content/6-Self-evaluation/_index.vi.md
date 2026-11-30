@@ -5,7 +5,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-Trong thời gian thực tập tại **Công ty TNHH AWS Việt Nam** từ **14/09/2026** đến **14/12/2026**, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức được trang bị tại trường vào môi trường làm việc thực tế.
+Trong thời gian thực tập tại **Công ty TNHH AWS Việt Nam** từ **14/09/2026** đến **30/11/2026**, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức được trang bị tại trường vào môi trường làm việc thực tế.
 
 Tôi tham gia dự án **Bite to Business**, một website bán thực phẩm B2B có Generative UI sử dụng Amazon Bedrock và được triển khai trên AWS, qua đó cải thiện các kỹ năng về kiến trúc cloud trên AWS, phát triển backend và frontend, CI/CD, viết tài liệu kỹ thuật và làm việc nhóm.
 

@@ -5,7 +5,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During my internship at **Amazon Web Services Vietnam Co., Ltd.** from **14/09/2026** to **14/12/2026**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.
+During my internship at **Amazon Web Services Vietnam Co., Ltd.** from **14/09/2026** to **30/11/2026**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.
 
 I participated in the **Bite to Business** project, a B2B food e-commerce website with Generative UI powered by Amazon Bedrock and deployed on AWS, through which I improved my skills in AWS cloud architecture, backend and frontend development, CI/CD, technical writing, and teamwork.
 

@@ -24,7 +24,7 @@ chapter: false
 
 &emsp; **Internship Position:** FCJ Cloud Intern
 
-&emsp; **Internship Duration:** From 14/09/2026 to 14/12/2026
+&emsp; **Internship Duration:** From 14/09/2026 to 30/11/2026
 
 ![My profile picture](/images/avatar.jpg)
 
