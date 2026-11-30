@@ -33,3 +33,4 @@ pre: " <b> 1.8. </b> "
 - Learned to identify what drives AWS spending and interpret commitment coverage and utilization.
 - Learned how to use CUR line items to trace AWS costs beyond the summaries in Cost Explorer.
 - Understood the TravelBuddy deployment flow on Elastic Beanstalk, the CI/CD stages, and how S3, Lambda, and DynamoDB work together.
+- **Final project progress: about 15%**: finalized the overall architecture and set up the 2-AZ VPC, security groups, IAM users with MFA, and AWS Budgets.

@@ -24,3 +24,6 @@ pre: " <b> 1.9. </b> "
 ### Week 9 Achievements:
 
 - Reviewed container deployment on Lightsail, ECS/Fargate, and EKS and the CI/CD stages in CodePipeline.
+- Finished reviewing container and CI/CD theory for the Coursera exam.
+- The backend was packaged with Docker, pushed to ECR, and running on ECS Fargate behind the ALB, with the `/api/health` check passing.
+- **Final project progress: about 40%**: completed ECR, Secrets Manager, task IAM roles, the ECS cluster/service, and the ALB.

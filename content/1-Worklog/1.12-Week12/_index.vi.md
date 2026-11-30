@@ -20,3 +20,5 @@ pre: " <b> 1.12. </b> "
 ### Kết quả đạt được tuần 12:
 
 - Hoàn thành toàn bộ workshop và các tài liệu đính kèm, nộp ngày 30/11/2026.
+- Rà soát lại toàn bộ hạ tầng AWS và đối chiếu cấu hình production với workshop.
+- **Tiến độ final project: 100%**: hoàn thành hệ thống, workshop, proposal và bản summary của nhóm.

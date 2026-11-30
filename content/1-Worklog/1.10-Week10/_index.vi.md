@@ -21,3 +21,9 @@ pre: " <b> 1.10. </b> "
 | 6   | - Làm Project cuối kì <br> - **Final project:** Đặt thời gian lưu CloudWatch Logs, tạo alarm cho lỗi 5xx của ALB, CPU và bộ nhớ, gửi email cho nhóm qua SNS. | 21/11/2026 | 21/11/2026 | |
 
 ### Kết quả đạt được tuần 10:
+
+- GitHub Actions tự động build và triển khai backend (ECR → ECS) và frontend (S3 → CloudFront) qua OIDC, không dùng access key.
+- Website chạy trên tên miền `bite2business.cloud` với HTTPS; frontend phục vụ từ S3 riêng tư qua CloudFront.
+- Tính năng AI gọi được Bedrock Nova Pro, câu người dùng được Guardrail kiểm tra trước.
+- Hệ thống có WAF giới hạn tốc độ, CloudWatch alarm và email cảnh báo qua SNS.
+- **Tiến độ final project: khoảng 70%**: hoàn thành CI/CD, CloudFront, DNS, HTTPS, Bedrock, WAF và giám sát cơ bản.

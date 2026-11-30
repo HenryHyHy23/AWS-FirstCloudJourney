@@ -21,3 +21,9 @@ pre: " <b> 1.10. </b> "
 | 6   | - Work on Final Project <br> - **Final project:** Set log retention in CloudWatch Logs and create alarms for ALB 5xx, CPU and memory that email the team through SNS. | 21/11/2026 | 21/11/2026 | |
 
 ### Week 10 Achievements:
+
+- GitHub Actions now builds and deploys the backend (ECR → ECS) and frontend (S3 → CloudFront) through OIDC, with no stored access keys.
+- The website runs on `bite2business.cloud` over HTTPS, with the frontend served from a private S3 bucket through CloudFront.
+- AI features call Bedrock Nova Pro, and user input is checked by the Guardrail first.
+- The system has WAF rate limits, CloudWatch alarms, and SNS email alerts.
+- **Final project progress: about 70%**: completed CI/CD, CloudFront, DNS, HTTPS, Bedrock, WAF, and basic monitoring.

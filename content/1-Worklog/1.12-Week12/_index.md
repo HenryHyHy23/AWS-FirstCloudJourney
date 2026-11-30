@@ -20,3 +20,5 @@ pre: " <b> 1.12. </b> "
 ### Week 12 Achievements:
 
 - Completed the entire workshop and all attached documents, submitted on November 30, 2026.
+- Reviewed the whole AWS setup and checked the production configuration against the workshop.
+- **Final project progress: 100%**: completed the system, workshop, proposal, and the team summary.

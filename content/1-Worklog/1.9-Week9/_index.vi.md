@@ -24,3 +24,6 @@ pre: " <b> 1.9. </b> "
 ### Kết quả đạt được tuần 9:
 
 - Nắm các cách triển khai container trên Lightsail, ECS/Fargate và EKS, cùng các bước CI/CD với CodePipeline.
+- Ôn tập xong phần lý thuyết container và CI/CD để chuẩn bị thi Coursera.
+- Backend được đóng gói Docker, đẩy lên ECR và chạy được trên ECS Fargate sau ALB, health check `/api/health` trả về kết quả.
+- **Tiến độ final project: khoảng 40%**: hoàn thành ECR, Secrets Manager, IAM role cho task, ECS cluster/service và ALB.

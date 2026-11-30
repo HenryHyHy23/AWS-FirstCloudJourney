@@ -33,3 +33,4 @@ pre: " <b> 1.8. </b> "
 - Biết cách xác định nguồn phát sinh chi phí AWS và đọc chỉ số coverage, utilization.
 - Biết cách truy vết chi phí AWS đến từng dòng trong CUR để phân tích sâu hơn báo cáo tổng hợp trong Cost Explorer.
 - Nắm luồng triển khai TravelBuddy lên Elastic Beanstalk, các bước CI/CD và cách phối hợp S3, Lambda và DynamoDB.
+- **Tiến độ final project: khoảng 15%**: chốt kiến trúc tổng thể, dựng xong VPC 2 AZ, security group, IAM user/MFA và AWS Budgets.
