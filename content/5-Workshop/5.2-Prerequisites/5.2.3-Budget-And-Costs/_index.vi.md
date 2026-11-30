@@ -19,7 +19,7 @@ Tạo ngân sách theo tháng trong AWS Budgets và cấu hình email cảnh bá
 
 1. Chọn **Customize (advanced)**, chọn **Cost budget** rồi chọn **Next**.
 2. Tại **Budget name**, nhập `b2b-monthly`.
-3. Chọn chu kỳ **Monthly** và loại ngân sách định kỳ; nhập mức ngân sách; production đang đặt `60` USD mỗi tháng.
+3. Chọn chu kỳ **Monthly** và loại ngân sách định kỳ; nhập mức ngân sách; cấu hình tham chiếu đặt `80` USD mỗi tháng.
 4. Kiểm tra phạm vi chi phí và các tùy chọn còn lại, sau đó chọn **Next**.
 
 ![Cấu hình cost budget](/images/5-Workshop/5.2-Prerequisites/5.2.3-Budget-And-Costs/5.2.3-step-1.png)

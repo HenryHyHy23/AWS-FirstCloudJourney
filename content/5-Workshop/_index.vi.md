@@ -11,6 +11,10 @@ Workshop hướng dẫn triển khai môi trường thực hành cho **Bite to B
 
 Tạo tài nguyên trên AWS, cấu hình từng dịch vụ bằng AWS Management Console và chụp ảnh các bước thực hiện.
 
+{{% notice note %}}
+**Lưu ý về ảnh minh họa:** Ảnh chụp trong lab guide được thực hiện trên một tài khoản AWS thực hành khác (`341853290594`), tạo riêng cho hướng dẫn này. Vì vậy một số thông tin trong ảnh như account ID, ARN, tên tài nguyên, tên bucket hay tên budget sẽ khác với giá trị tham chiếu trong phần chữ, vốn theo tài khoản production (`357646930356`). Khi thực hành, hãy dùng giá trị trong tài khoản của bạn.
+{{% /notice %}}
+
 ## Kiến trúc tổng quan
 
 Người dùng truy cập website qua **Amazon CloudFront**. Frontend được lưu trong bucket **Amazon S3**; các yêu cầu `/api/*` được chuyển đến **Application Load Balancer** và backend chạy trên **Amazon ECS Fargate**. Backend kết nối **Supabase** để quản lý dữ liệu và xác thực.Đồng thời kết nối với các dịch vụ khác để phục vụ các nghiệp vụ của website.

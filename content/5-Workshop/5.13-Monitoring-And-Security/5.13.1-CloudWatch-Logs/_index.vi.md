@@ -15,7 +15,6 @@ pre: " <b> 5.13.1. </b> "
 
 5. Tại log group, mở log stream mới nhất để kiểm tra thông báo khởi động và request.
 
-(Đã làm ở 5.13.1)
 
 {{% notice info %}}
 **Kết quả mong đợi (minh họa)**

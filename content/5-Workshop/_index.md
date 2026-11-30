@@ -11,6 +11,10 @@ This workshop walks through deploying a practice environment for **Bite to Busin
 
 Create AWS resources, configure each service through the AWS Management Console, and capture screenshots along the way.
 
+{{% notice note %}}
+**About the screenshots:** The lab screenshots were captured in a separate AWS practice account (`341853290594`) created only for this guide. Some values in the images, such as the account ID, ARNs, resource names, bucket names, and budget names, therefore differ from the reference values in the text, which follow the production account (`357646930356`). When you follow the lab, use the values from your own account.
+{{% /notice %}}
+
 ## Architecture overview
 
 Users access the website through **Amazon CloudFront**. The frontend is stored in an **Amazon S3** bucket, while `/api/*` requests are routed to an **Application Load Balancer** and a backend running on **Amazon ECS Fargate**. The backend connects to **Supabase** for data and authentication, as well as other services that support website operations.

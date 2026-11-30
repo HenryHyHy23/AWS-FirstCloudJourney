@@ -15,7 +15,6 @@ pre: " <b> 5.13.1. </b> "
 
 5. Open the latest log stream to inspect startup messages and requests.
 
-(Already completed in 5.13.1)
 
 {{% notice info %}}
 **Expected result (demo)**

@@ -19,7 +19,7 @@ Create a monthly budget in AWS Budgets and configure email alerts to monitor spe
 
 1. Choose **Customize (advanced)**, select **Cost budget**, and choose **Next**.
 2. Under **Budget name**, enter `b2b-monthly`.
-3. Choose a **Monthly** period and a recurring budget; enter the budget amount; production uses `60` USD per month.
+3. Choose a **Monthly** period and a recurring budget; enter the budget amount; the reference setup uses `80` USD per month.
 4. Review the cost scope and remaining options, then choose **Next**.
 
 ![Cost budget configuration](/images/5-Workshop/5.2-Prerequisites/5.2.3-Budget-And-Costs/5.2.3-step-1.png)
