@@ -109,7 +109,7 @@ Ngoài AWS: Supabase (PostgreSQL + Auth), SePay (thanh toán), Cloudinary (ảnh
 3. **Phát triển API, giao diện và phân quyền** – Hoàn thành
 4. **Triển khai hạ tầng AWS và CI/CD** – Hoàn thành
 5. **Tích hợp SePay, Vietmap, Cloudinary, Bedrock và Generative UI** – Hoàn thành
-6. **Kiểm thử, tối ưu chi phí và đo hiệu quả Generative UI** – Đang thực hiện
+6. **Kiểm thử, tối ưu chi phí và đo hiệu quả Generative UI** – Hoàn thành
 
 #### Yêu cầu kỹ thuật
 

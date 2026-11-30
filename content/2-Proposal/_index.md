@@ -109,7 +109,7 @@ Outside AWS: Supabase (PostgreSQL + Auth), SePay (payments), Cloudinary (images)
 3. **API, interface, and role-based access** – Completed
 4. **AWS infrastructure and CI/CD** – Completed
 5. **SePay, Vietmap, Cloudinary, Bedrock, and Generative UI integration** – Completed
-6. **Testing, cost optimization, and Generative UI evaluation** – In progress
+6. **Testing, cost optimization, and Generative UI evaluation** – Completed
 
 #### Technical Requirements
 
