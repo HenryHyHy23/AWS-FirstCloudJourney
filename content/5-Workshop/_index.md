@@ -50,4 +50,5 @@ By the end of this workshop, you will be able to:
 14. **CI/CD:** GitHub Actions deployments for backend and frontend.
 15. **Testing and validation:** Verify application flows, simulate payment, and inspect logs and metrics.
 16. **Resource cleanup:** Remove workshop resources after completion.
+17. **Demo link:** Watch the demo video of the deployed system.
 

@@ -50,3 +50,4 @@ Sau workshop, bạn có thể:
 14. **CI/CD:** GitHub Actions triển khai backend và frontend.
 15. **Kiểm thử và đánh giá:** Kiểm tra luồng ứng dụng, thanh toán thử, logs và metrics.
 16. **Dọn dẹp tài nguyên:** Xóa tài nguyên thực hành sau khi hoàn tất.
+17. **Link demo:** Xem video demo hệ thống đã triển khai.
